@@ -28,7 +28,7 @@ nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px}
 .btn i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--accent2);font-style:normal}
 .hero{position:relative;padding:24px 18px 28px;background:radial-gradient(120% 70% at 50% 0%,#5b2bb3 0%,#2a1250 40%,var(--bg) 80%);overflow:hidden}
 .hero small{display:block;color:var(--muted);margin-bottom:4px}
-.hero h1{font-size:clamp(88px,30vw,150px);position:relative;z-index:2;background:linear-gradient(#fff 40%,#cdb6ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:lowercase}
+.hero h1{font-size:clamp(52px,20vw,120px);white-space:nowrap;position:relative;z-index:2;background:linear-gradient(#fff 40%,#cdb6ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:lowercase}
 .photo{height:230px;margin:-22px auto 0;width:210px;position:relative;z-index:1;border-radius:110px 110px 0 0;background:linear-gradient(#3a1b6e,#1a0d33);display:grid;place-items:end center;overflow:hidden}
 .photo span{font-family:Anton,Impact,sans-serif;font-size:150px;line-height:.8;color:rgba(155,92,255,.35)}
 .hero h2{font-size:34px;margin:18px 0 16px;position:relative;z-index:2}
@@ -50,6 +50,8 @@ section h3{font-size:34px;margin-bottom:14px}
 .thumb{position:relative;height:180px;display:flex;align-items:flex-end;padding:14px 16px;font-family:Anton,Impact,sans-serif;font-size:40px;color:rgba(255,255,255,.92)}
 .thumb::after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);width:54px;height:54px;border-radius:50%;background:rgba(12,8,20,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;font:400 18px Inter,sans-serif;padding-left:3px}
 .t1{background:linear-gradient(135deg,#3b1a7a,#9b5cff)}
+.thumb.vert{height:380px;font-size:0;justify-content:center;align-items:center}
+.thumb.vert::before{content:"";position:absolute;top:14px;left:50%;width:198px;height:352px;transform:translateX(-50%);border-radius:14px;background:linear-gradient(rgba(12,8,20,.1),rgba(12,8,20,.5)),var(--img) center/cover;box-shadow:0 8px 30px rgba(0,0,0,.5)}
 .t2{background:linear-gradient(135deg,#0f2a5c,#6d9bff)}
 .t3{background:linear-gradient(135deg,#4a1a5c,#d27bff)}
 .card div.c{padding:14px 16px 16px}
@@ -92,16 +94,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
 <section class="about" id="about">
   <h3 class="display">Про мене</h3>
-  <p>Я molower — відеомонтажер. Збираю з сирого матеріалу динамічні ролики: ритм, звук, кольор і подача працюють на те, щоб глядач додивився до кінця. Більше року працюю в DaVinci Resolve.</p>
+  <p>Я molower — відеомонтажер. Збираю з сирого матеріалу динамічні ролики: ритм, звук, колір і подача працюють на те, щоб глядач додивився до кінця. Більше року працюю в DaVinci Resolve.</p>
   <button class="btn" onclick="contact()">Написати мені <i>↗</i></button>
 </section>
 
 
 <section id="work">
   <h3 class="display">Вибрані відеороботи</h3>
-  <a class="card" href="#"><div class="thumb t1">Reels</div><div class="c"><h4>Динамічні Reels для бренду</h4><p>Швидкий ритм, субтитри й ефекти для вертикального відео.</p><span class="tag">Short-form</span></div></a>
-  <a class="card" href="#"><div class="thumb t2">YouTube</div><div class="c"><h4>Відео для YouTube-каналу</h4><p>Монтаж із утриманням уваги: склейка, звук, графіка.</p><span class="tag">Long-form</span></div></a>
-  <a class="card" href="#"><div class="thumb t3">Ad</div><div class="c"><h4>Рекламний ролик</h4><p>Короткий сюжет, який підводить глядача до дії.</p><span class="tag">Реклама</span></div></a>
+  <a class="card" href="https://youtu.be/LGAnVeNYIQM" target="_blank" rel="noopener"><div class="thumb t1" style="background-image:linear-gradient(rgba(12,8,20,.15),rgba(12,8,20,.7)),url(https://img.youtube.com/vi/LGAnVeNYIQM/hqdefault.jpg);background-size:cover;background-position:center">Video</div><div class="c"><h4>Відеоробота</h4><p>Монтаж у DaVinci Resolve.</p><span class="tag">Відео</span></div></a>
+  <a class="card" href="https://youtu.be/0ZNEurGQFsw" target="_blank" rel="noopener"><div class="thumb t2" style="background-image:linear-gradient(rgba(12,8,20,.15),rgba(12,8,20,.7)),url(https://img.youtube.com/vi/0ZNEurGQFsw/hqdefault.jpg);background-size:cover;background-position:center">YouTube</div><div class="c"><h4>Відео для YouTube-каналу</h4><p>Монтаж із утриманням уваги: склейка, звук, графіка.</p><span class="tag">Long-form</span></div></a>
+  <a class="card" href="https://youtube.com/shorts/Duc1yExm0TE" target="_blank" rel="noopener"><div class="thumb t3 vert" style="--img:url(https://img.youtube.com/vi/Duc1yExm0TE/hqdefault.jpg)">Shorts</div><div class="c"><h4>Вертикальне відео</h4><p>Монтаж у DaVinci Resolve.</p><span class="tag">Shorts</span></div></a>
 </section>
 
 <section class="cta" id="contact">
@@ -113,8 +115,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
   <h3 class="display">Мої соцмережі</h3>
   <div class="soc-list">
     <a class="soc display" href="https://t.me/molower" onclick="contact();return false"><span>Telegram <small>@molower</small></span><span>↗</span></a>
-    <a class="soc display" href="#" target="_blank" rel="noopener"><span>Instagram <small>додайте посилання</small></span><span>↗</span></a>
-    <a class="soc display" href="#" target="_blank" rel="noopener"><span>TikTok <small>додайте посилання</small></span><span>↗</span></a>
+    <a class="soc display" href="https://www.instagram.com/molower1/" target="_blank" rel="noopener"><span>Instagram <small>@molower1</small></span><span>↗</span></a>
+    <a class="soc display" href="https://www.tiktok.com/@molower1" target="_blank" rel="noopener"><span>TikTok <small>@molower1</small></span><span>↗</span></a>
   </div>
 </section>
 <footer>© molower</footer>
